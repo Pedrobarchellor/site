@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fly Dreams - Voando Alto</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+        body { background: #f5f5f5; color: #333; line-height: 1.6; }
+        
+        #cabecalho { 
+            background: #003366; 
+            color: white; 
+            padding: 20px; 
+            text-align: center;
+        }
+        
+        #banner-principal { 
+            background: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80') center/cover;
+            height: 300px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            text-align: center; 
+            color: white;
+        }
+        
+        #container-principal { 
+            max-width: 800px; 
+            margin: 20px auto; 
+            padding: 0 20px; 
+        }
+        
+        #botao-acao {
+            display: inline-block; 
+            background: #ff6600; 
+            color: white; 
+            padding: 10px 20px; 
+            text-decoration: none; 
+            border-radius: 5px; 
+            margin: 10px 0; 
+        }
+        
+        #destinos-grid { 
+            display: flex; 
+            flex-wrap: wrap; 
+            justify-content: space-between; 
+            margin: 20px 0; 
+        }
+        
+        #destino-card { 
+            background: white;
+            color: yellow;
+            width: 48%; 
+            padding: 15px; 
+            margin-bottom: 20px; 
+            border-radius: 5px; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-shadow: 
+    -1px -1px 0 black,
+    1px -1px 0 black,
+    -1px 1px 0 black,
+    1px 1px 0 black;
+        }
+        
+        #rodape { 
+            background: #003366; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+            margin-top: 20px; 
+        }
+
+        #link-menu {
+            display: flex;
+            justify-content: end;
+            gap: 30px;
+
+        }
+
+        #link-menu a {
+
+            color: white;
+            align-items: center;
+            text-align: center;
+            text-decoration: none;
+
+        }
+
+        #slogan{
+            gap: 10px;
+            color: orange;
+            display: flex;
+        }
+
+
+        
+        
+    </style>
+
+</head>
+<body>
+    <header id="cabecalho">
+        <div id="slogan">
+            <h1 id="aviao"><i class="fa fa-fighter-jet" style="font-size:24px"> Fly Dreams</i></h1>
+        </div>
+        <nav id="link-menu">
+            <a href="#"><i class="fa fa-home" style="font-size:24px"> Início</i></a>
+            <a href="#"><i class="fa fa-plane" style="font-size:24px"> Voos</i></a>
+            <a href="#"><i class="fa fa-envelope" style="font-size:24px"></i> Contato</i></a>
+            <a href="#"><i class="fa fa-info-circle" style="font-size:24px"></i> Sobre</i></a>
+        </nav>
+        <h1>Fly Dreams</h1>
+        <p>Sua melhor experência em viagens</p>
+    </header>
+
+    <section id="banner-principal">
+        <div>
+            <h2>Voando para novos horizontes</h2>
+            <a href="#voos" id="botao-acao">Reserve seu voo</a>
+        </div>
+    </section>
+
+    <div id="container-principal">
+        <h2 id="voos" style="text-align: center; margin: 20px 0;">Nossos Destaques</h2>
+        <div id="destinos-grid">
+            <div id="destino-card" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfXhx0IDfm7xssKk44bXO77yuYcihaygbZ4A&s); background-repeat: no-repeat; background-size: cover;" >
+                <h3>Curitiba</h3>
+                <p>A partir de R$ 299</p>
+                <a href="#" id="botao-acao">Reservar</a>
+            </div>
+            <div id="destino-card" style="background-image: url(https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Vista_da_cidade_de_Guarulhos_%28SP%29.JPG/330px-Vista_da_cidade_de_Guarulhos_%28SP%29.JPG);background-repeat: no-repeat; background-size: cover;  ">
+                <h3>São Paulo</h3>
+                <p>A partir de R$ 199</p>
+                <a href="#" id="botao-acao">Reservar</a>
+            </div>
+            <div id="destino-card" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6faBEl6qYs7rVCb6QgTaxjwJiypEjzGZ5_g&s); background-repeat: no-repeat; background-size: cover;">
+                <h3>Orlando</h3>
+                <p>A partir de R$ 1.599</p>
+                <a href="#" id="botao-acao">Reservar</a>
+            </div>
+            <div id="destino-card" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrv_AMTmmufv0vQM4lafBctGYscqVEFoCKtg&s); background-repeat: no-repeat; background-size: cover;">
+                <h3>Lisboa</h3>
+                <p>A partir de R$ 2.299</p>
+                <a href="#" id="botao-acao">Reservar</a>
+            </div>
+        </div>
+    </div>
+
+    <footer id="rodape">
+        <p>Fly Dreams &copy; 2025 - Telefone: (21) 1234-5678</p>
+    </footer>
+</body>
+</html>
